@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 前端
+frontend/
+financial_web/
+node_modules/
+
+# 文档
+*.md
+!requirements.txt
+
+# 环境文件
+.env
+.env.local
+.env.*.local
+
+# Docker
+docker/Dockerfile
+docker/docker-compose.yml
+docker/.env.docker
+
+# 其他
+*.log
+.DS_Store
+Thumbs.db

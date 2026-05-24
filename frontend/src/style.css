@@ -1,0 +1,250 @@
+:root {
+  --el-color-primary: #4facfe;
+  --el-color-primary-light: rgba(79, 172, 254, 0.1);
+  --el-bg-color: #0c0c1e;
+  --el-bg-color-page: #0c0c1e;
+  --el-bg-color-overlay: rgba(30, 30, 60, 0.95);
+  --el-text-color-primary: #ffffff;
+  --el-text-color-regular: rgba(255, 255, 255, 0.9);
+  --el-text-color-secondary: rgba(255, 255, 255, 0.7);
+  --el-text-color-placeholder: rgba(255, 255, 255, 0.5);
+  --el-border-color: rgba(255, 255, 255, 0.1);
+  --el-border-color-light: rgba(255, 255, 255, 0.05);
+}
+
+body {
+  background: linear-gradient(135deg, #0c0c1e 0%, #1a1a3e 50%, #0d0d2b 100%);
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+.el-dropdown-menu {
+  background: rgba(30, 30, 60, 0.98) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.el-dropdown-menu__item {
+  color: rgba(255, 255, 255, 0.9) !important;
+  background: rgba(30, 30, 60, 0.98) !important;
+}
+
+.el-dropdown-menu__item:hover {
+  background: rgba(79, 172, 254, 0.2) !important;
+  color: #4facfe !important;
+}
+
+.el-form {
+  --el-form-label-font-color: rgba(255, 255, 255, 0.9);
+}
+
+.el-form-item__label {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.el-input__wrapper {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow: none !important;
+}
+
+.el-input__wrapper:hover {
+  border-color: rgba(79, 172, 254, 0.5) !important;
+}
+
+.el-input__wrapper.is-focus {
+  border-color: #4facfe !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.el-input__inner {
+  color: #ffffff !important;
+}
+
+.el-input__inner::placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.el-select__wrapper {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow: none !important;
+}
+
+.el-select__wrapper:hover {
+  border-color: rgba(79, 172, 254, 0.5) !important;
+}
+
+.el-select__wrapper.is-focused {
+  border-color: #4facfe !important;
+  background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.el-select__placeholder {
+  color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.el-select-dropdown {
+  background: rgba(30, 30, 60, 0.98) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.el-select-dropdown__item {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.el-select-dropdown__item:hover {
+  background: rgba(79, 172, 254, 0.2) !important;
+}
+
+.el-select-dropdown__item.is-selected {
+  color: #4facfe !important;
+  background: rgba(79, 172, 254, 0.15) !important;
+}
+
+.el-input-number {
+  --el-input-bg-color: rgba(255, 255, 255, 0.08);
+  --el-input-border-color: rgba(255, 255, 255, 0.15);
+  --el-input-text-color: #ffffff;
+}
+
+.el-input-number .el-input__wrapper {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow: none !important;
+}
+
+.el-input-number .el-input__inner {
+  color: #ffffff !important;
+}
+
+.el-input-number__decrease,
+.el-input-number__increase {
+  background: rgba(255, 255, 255, 0.1) !important;
+  color: rgba(255, 255, 255, 0.8) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.el-input-number__decrease:hover,
+.el-input-number__increase:hover {
+  color: #4facfe !important;
+}
+
+.el-time-picker {
+  --el-timepicker-border-color: rgba(255, 255, 255, 0.15);
+}
+
+.el-time-panel {
+  background: rgba(30, 30, 60, 0.98) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.el-time-spinner__item {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.el-time-spinner__item:hover {
+  background: rgba(79, 172, 254, 0.2) !important;
+}
+
+.el-switch {
+  --el-switch-off-color: rgba(255, 255, 255, 0.15);
+  --el-switch-on-color: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.el-switch.is-checked .el-switch__core {
+  background: linear-gradient(135deg, #4facfe, #00f2fe) !important;
+  border-color: #4facfe !important;
+}
+
+.el-table {
+  --el-table-bg-color: transparent !important;
+  --el-table-tr-bg-color: transparent !important;
+  --el-table-header-bg-color: rgba(79, 172, 254, 0.1) !important;
+  --el-table-row-hover-bg-color: rgba(79, 172, 254, 0.15) !important;
+  --el-table-border-color: rgba(255, 255, 255, 0.1) !important;
+  --el-table-row-bg-color: transparent !important;
+  background: transparent !important;
+}
+
+.el-table .el-table__inner-wrapper::before {
+  background: transparent !important;
+}
+
+.el-table th.el-table__cell {
+  color: rgba(255, 255, 255, 0.9) !important;
+  background: rgba(79, 172, 254, 0.1) !important;
+}
+
+.el-table td.el-table__cell {
+  color: rgba(255, 255, 255, 0.7) !important;
+  background: transparent !important;
+}
+
+.el-table--striped .el-table__body tr.el-table__row--striped td.el-table__cell {
+  background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.el-table__body tr:hover > td.el-table__cell {
+  background: rgba(79, 172, 254, 0.15) !important;
+}
+
+.el-table__body tr.current-row > td.el-table__cell {
+  background: rgba(79, 172, 254, 0.2) !important;
+}
+
+.el-table__empty-text {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.el-pagination {
+  --el-pagination-bg-color: transparent;
+  --el-pagination-text-color: rgba(255, 255, 255, 0.7);
+  --el-pagination-button-bg-color: rgba(255, 255, 255, 0.1);
+}
+
+.el-pagination button:disabled {
+  color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.el-pagination .btn-next,
+.el-pagination .btn-prev {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.el-pagination .el-pager li {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.el-pagination .el-pager li.active {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%) !important;
+  color: #ffffff !important;
+}
+
+.el-button {
+  --el-button-bg-color: rgba(255, 255, 255, 0.1);
+  --el-button-border-color: rgba(255, 255, 255, 0.2);
+  --el-button-text-color: rgba(255, 255, 255, 0.9);
+  --el-button-hover-bg-color: rgba(255, 255, 255, 0.15);
+  --el-button-hover-border-color: rgba(79, 172, 254, 0.5);
+  --el-button-hover-text-color: #4facfe;
+}
+
+.el-button--primary {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe) !important;
+  border: none !important;
+  color: #ffffff !important;
+}
+
+.el-button--primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.el-alert {
+  --el-alert-bg-color: rgba(255, 255, 255, 0.1);
+  --el-alert-border-color: rgba(255, 255, 255, 0.1);
+}
+
+.el-alert__title {
+  color: rgba(255, 255, 255, 0.9) !important;
+}
